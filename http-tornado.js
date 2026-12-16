@@ -1,9 +1,9 @@
-// credits by stressify.st | ipstress.st
-// credits by stressify.st | ipstress.st
-// credits by stressify.st | ipstress.st
-// credits by stressify.st | ipstress.st
-// credits by stressify.st | ipstress.st
-// credits by stressify.st | ipstress.st
+// credits by STRESSTE.ST | IP-STRESSER.CO
+// credits by STRESSTE.ST | IP-STRESSER.CO
+// credits by STRESSTE.ST | IP-STRESSER.CO
+// credits by STRESSTE.ST | IP-STRESSER.CO
+// credits by STRESSTE.ST | IP-STRESSER.CO
+// credits by STRESSTE.ST | IP-STRESSER.CO
 
 const net = require('net');
 const tls = require('tls');
